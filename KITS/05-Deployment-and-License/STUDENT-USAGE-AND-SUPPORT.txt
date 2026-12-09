@@ -1,0 +1,31 @@
+MOTIONFORGE — STUDENT USAGE & SUPPORT POLICY
+===========================================
+
+Product: motionforgeUml
+Publisher: MotionForge (https://motionforge.site)
+License: MIT License (see ../../LICENSE)
+
+1. PERMITTED USES
+-----------------
+- Learning and studying the source code, architecture, and diagramming engine.
+- Modifying, rebranding, and customizing the project for academic coursework,
+  capstone projects, hackathons, and viva/interview presentations.
+- Showcasing your customized build and live deployment in your personal
+  portfolio.
+
+2. RESTRICTIONS ON THE PAID DELIVERY KIT (KITS/)
+------------------------------------------------
+- While the motionforgeUml source code is licensed under the MIT License
+  (see ../../LICENSE), the curated MotionForge Student Delivery Kit inside
+  KITS/ (guides, viva Q&As, academic report template, and presentation
+  blueprint) is provided strictly for enrolled students.
+- Do NOT resell, redistribute, or publish the paid KITS/ bundle as your own
+  commercial courseware or template pack.
+- Do NOT commit real API keys, personal credentials, or build caches to
+  public repositories.
+
+3. SUPPORT BOUNDARIES
+---------------------
+- Use KITS/01-Setup-and-Troubleshooting/Troubleshooting-FAQ.pdf first for
+  environment, port, Node.js, Rust/Tauri, or icon-pack issues.
+- For official updates and documentation, visit https://motionforge.site.

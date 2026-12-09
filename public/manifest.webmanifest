@@ -1,0 +1,32 @@
+{
+  "name": "motionforgeUml",
+  "short_name": "motionforgeUml",
+  "description": "motionforgeUml — open-source, local-first diagramming and architecture modeling app. Works offline.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#eceae7",
+  "theme_color": "#ea580c",
+  "categories": ["productivity", "design", "utilities"],
+  "icons": [
+    { "src": "pwa/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "pwa/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "pwa/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "file_handlers": [
+    {
+      "action": "./",
+      "accept": {
+        "application/x-motionforgeuml+json": [".motionforgeuml"],
+        "application/x-motionforge+json": [".motionforge"],
+        "application/x-motionforge+json": [".motionforge"],
+        "application/vnd.jgraph.mxfile": [".drawio"]
+      },
+      "icons": [{ "src": "pwa/file-256.png", "sizes": "256x256", "type": "image/png" }]
+    }
+  ],
+  "launch_handler": { "client_mode": "focus-existing" }
+}

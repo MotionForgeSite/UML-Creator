@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Declares the .motionforgeuml, .motionforge, and .motionforge types so file managers show them with the document icon. -->
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-motionforgeuml+json">
+    <comment>motionforgeUML Diagram</comment>
+    <sub-class-of type="application/json"/>
+    <icon name="application-x-motionforgeuml+json"/>
+    <glob pattern="*.motionforgeuml"/>
+  </mime-type>
+  <mime-type type="application/x-motionforge+json">
+    <comment>motionforgeUML Diagram</comment>
+    <sub-class-of type="application/json"/>
+    <icon name="application-x-motionforge+json"/>
+    <glob pattern="*.motionforge"/>
+  </mime-type>
+  <mime-type type="application/x-motionforge+json">
+    <comment>motionforgeUML Diagram</comment>
+    <sub-class-of type="application/json"/>
+    <icon name="application-x-motionforge+json"/>
+    <glob pattern="*.motionforge"/>
+  </mime-type>
+</mime-info>

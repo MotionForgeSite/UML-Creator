@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MSI: .motionforge and .motionforge files get the document icon (bundle.windows.wix.componentRefs).
+     The ProgId is the one Tauri declares for the association: "<productName>.<ext>". -->
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Fragment>
+    <DirectoryRef Id="INSTALLDIR">
+      <Component Id="MotionForgeFileIcon" Guid="*">
+        <RegistryValue Root="HKMU" Key="Software\Classes\motionforgeUml.motionforgeuml\DefaultIcon" Type="string" Value="&quot;[INSTALLDIR]icons\motionforgeuml-file.ico&quot;" KeyPath="yes" />
+        <RegistryValue Root="HKMU" Key="Software\Classes\motionforgeUml.motionforge\DefaultIcon" Type="string" Value="&quot;[INSTALLDIR]icons\motionforgeuml-file.ico&quot;" />
+        <RegistryValue Root="HKMU" Key="Software\Classes\motionforgeUml.legacy\DefaultIcon" Type="string" Value="&quot;[INSTALLDIR]icons\motionforgeuml-file.ico&quot;" />
+      </Component>
+    </DirectoryRef>
+  </Fragment>
+</Wix>

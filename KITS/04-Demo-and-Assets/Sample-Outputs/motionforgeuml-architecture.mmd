@@ -1,0 +1,8 @@
+flowchart TD
+  User([User Browser / Tauri Desktop]) --> UI[motionforgeUml Studio UI]
+  UI --> Canvas[SVG Canvas & Interactive Layer]
+  UI --> Layout[Auto-Layout Engine: Dagre / ELKjs]
+  UI --> AI[BYOK AI Assistant: 20 Providers]
+  AI --> KeyVault[(WebCrypto AES-GCM / OS Keychain)]
+  Canvas --> Export[11-Format Exporter: PNG / SVG / PDF / GIF / MP4 / Draw.io / VSDX]
+  Canvas --> Storage[(IndexedDB / Local .motionforge JSON)]
